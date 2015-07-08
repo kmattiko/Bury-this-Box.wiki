@@ -1,17 +1,17 @@
 ##User Stories & Breakdowns##
 
-####Sam will click login to have Dropbox authenticate her and give her access to her dropbox account in order to store her data
+####Sam will click login to be authenticated so that she can have access to her storage account
 
 * [ ] Landing page to explain purpose (M)
 * [ ] When app is accessed it needs to look for authentication (L)
-* [ ] Log In button is present and routing to DropBox (L)
-* [ ] Dropbox authentication recognizes user (M)
+* [ ] Log In button is present and routing to authentication (L)
+* [ ] By authenticating, her personal data is recognized (M)
 * [ ] User information is displayed so they know they are signed in (L)
 * [ ] Routes to create page (S)
 
 https://github.com/kmattiko/Parting-Stamp/issues/2
 
-####Sam needs to create a folder for her items with information she selects so that she can recognize where it is stored later and it is grouped together
+####Sam needs to create a box for her pictures so that her pictures are grouped together in one personalized box
 
 * [ ] Form present for user to input “box” name and info (S)
 * [ ] Information from submitted Form is saved somewhere (non visible to user) (L)
@@ -20,7 +20,7 @@ https://github.com/kmattiko/Parting-Stamp/issues/2
 
 https://github.com/kmattiko/Parting-Stamp/issues/3
 
-#### Sam needs to add new pictures to a list so that she can have them available through this app
+#### Sam needs to add new pictures to her box so that...
 
 * [ ] A drag and drop box needs to be visually represented (S)
 * [ ] Drag and drop needs to accept new information (L)
@@ -53,6 +53,12 @@ https://github.com/kmattiko/Parting-Stamp/issues/6
 * [ ] Json data needs deleted in model (L)
 
 https://github.com/kmattiko/Parting-Stamp/issues/7
+
+#### Sam can add captions to photos that she is adding so that it has more of a story
+
+#### Sam can choose how long the box will be hidden so that she has separation from the pictures
+
+#### Sam can journal while her box is buried
 
 ##Stretch Goals##
 
