@@ -25,7 +25,7 @@ https://github.com/kmattiko/Parting-Stamp/issues/3
 * [ ] A drag and drop box needs to be visually represented (S)
 * [ ] Drag and drop needs to accept new information (L)
 * [ ] Picture needs to be converted to json data (M)
-* [ ] Gathered Json data needs to be gathered as a group (M)
+* [ ] Gathered Json data needs to be put in a group (M)
 
 https://github.com/kmattiko/Parting-Stamp/issues/4
 
